@@ -1,0 +1,26 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Error Prevention
+    - always_use_package_imports
+    - avoid_print
+    - avoid_web_libraries_in_flutter
+    - empty_statements
+    - no_logic_in_create_state
+    - valid_regexps
+
+    # Performance (Critical for limited resources)
+    - prefer_const_constructors
+    - prefer_const_constructors_in_immutables
+    - prefer_const_declarations
+    - prefer_const_literals_to_create_immutables
+
+    # Style & Maintainability
+    - camel_case_types
+    - library_names
+    - file_names
+    - curly_braces_in_flow_control_structures
+    - prefer_final_locals
+    - sort_child_properties_last
+    - use_key_in_widget_constructors
